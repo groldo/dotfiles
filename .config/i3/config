@@ -165,17 +165,19 @@ bar {
         workspace_min_width 24
         padding 2px 8px 2px 8px
         strip_workspace_numbers yes
+	font pango:monospace Bold 11
+	height 25
 
         colors {
-        background #141c21
-        statusline #141c21
-        separator #141c21
+		background #141c21
+		statusline #141c21
+		separator #141c21
 
-        # colour of border, background, and text
-        focused_workspace #141c21 #d12f2c #93a1a1
-        active_workspace #141c21 #141c21 #93a1a1
-        inactive_workspace #141c21 #141c21 #93a1a1
-        urgent_workspace #141c21 #b08500 #93a1a1
+		# colour of border, background, and text
+		focused_workspace #141c21 #d12f2c #93a1a1
+		active_workspace #141c21 #141c21 #93a1a1
+		inactive_workspace #141c21 #141c21 #93a1a1
+		urgent_workspace #141c21 #b08500 #93a1a1
         }
 }
 
