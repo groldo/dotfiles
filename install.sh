@@ -1,8 +1,9 @@
 #!/bin/bash
 
-apt-get update && \
-	apt-get install -y fzf \
-						zsh-autosuggestions \
-						xclip \
-						feh \
-						xsel
+apt-get update
+apt-get install -y fzf \
+			zsh-autosuggestions \
+			xclip \
+			feh \
+			picom \
+			xsel
