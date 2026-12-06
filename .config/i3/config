@@ -1,7 +1,12 @@
 # set magic key to win key
 set $mod Mod4
 
+include config.d/*.conf
+
 font pango:monospace 8
+
+# Start picom
+exec_always --no-startup-id picom
 
 # Set wallpaper
 exec --no-startup-id feh --bg-scale ~/.wallpaper.png
